@@ -36,8 +36,8 @@ PROMPTS = {
     "v2": V2,
     "v3": V3,
 }
-
-ACTIVE = "v2"
+# gate check: v3 approved
+ACTIVE = "v3"
 
 
 def system_prompt(version: str) -> str:

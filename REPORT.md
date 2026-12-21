@@ -118,7 +118,7 @@ v3 כתב 11 טענות וכיסה רכב (7 שנים) וסוללה (8 שנים)
 
 ### הערת ה-Action ב-PR החסום
 
-![הערת GitHub Action ב-PR החסום](screenshots\git_x.png)
+![הערת GitHub Action ב-PR החסום](screenshots/git_x.png)
 
 ### מה חסם ולמה זה נכון
 
